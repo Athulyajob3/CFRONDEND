@@ -1,0 +1,21 @@
+ #bg1{
+  background-image: url("https://d3tl80hy6t5toy.cloudfront.net/wp-content/uploads/sites/3/2017/09/07134411/2017-09-14-Interviews-ThinkstockPhotos-621579258.jpg");
+  height: 600px;
+  width: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: top;
+ }
+
+ .innerbox{
+  background-color: rgba(112, 112, 95, 0.46);
+ }
+
+  #bg2{
+  background-image: url("https://wolfleadership.au/wp-content/uploads/2023/05/shutterstock_2270651955.jpg");
+  height: 600px;
+  width: 100%;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: top;
+  }
